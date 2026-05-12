@@ -1,0 +1,1 @@
+<nom>Dupont</nom> <age>12</age>
